@@ -1,0 +1,64 @@
+export const navLinks = [
+    { name: "About", href: "#about" },
+    { name: "Skills", href: "#skills" },
+    { name: "Projects", href: "#projects" },
+    { name: "Experience", href: "#experience" },
+    { name: "Contact", href: "#contact" },
+];
+
+export const skills = [
+    {
+        category: "Frontend",
+        items: ["React", "Next.js", "Tailwind CSS", "TypeScript", "Framer Motion", "Redux"],
+    },
+    {
+        category: "Backend",
+        items: ["Node.js", "Express", "PostgreSQL", "MongoDB", "Prisma", "Supabase"],
+    },
+    {
+        category: "Tools & DevOps",
+        items: ["Git", "Docker", "AWS", "Vercel", "Linux", "Figma"],
+    },
+];
+
+export const projects = [
+    {
+        title: "E-Commerce Platform",
+        description: "A full-featured shopping platform with cart, checkout, and admin dashboard.",
+        tags: ["Next.js", "Prisma", "Stripe", "Tailwind"],
+        imageUrl: "/projects/project1.png",
+        demoUrl: "https://example.com",
+        repoUrl: "https://github.com",
+    },
+    {
+        title: "Task Management App",
+        description: "Real-time collaboration tool for teams to manage tasks and projects.",
+        tags: ["React", "Firebase", "Redux", "Material UI"],
+        imageUrl: "/projects/project2.png",
+        demoUrl: "https://example.com",
+        repoUrl: "https://github.com",
+    },
+    {
+        title: "AI Chat Interface",
+        description: "Modern chat interface interacting with OpenAI API.",
+        tags: ["TypeScript", "Next.js", "OpenAI API", "Radix UI"],
+        imageUrl: "/projects/project3.png",
+        demoUrl: "https://example.com",
+        repoUrl: "https://github.com",
+    },
+];
+
+export const experience = [
+    {
+        company: "Tech Solutions Inc.",
+        role: "Full Stack Developer",
+        date: "2023 - Present",
+        description: "Leading development of client-facing web applications using Next.js and Node.js.",
+    },
+    {
+        company: "StartUp Hub",
+        role: "Frontend Helper Intern",
+        date: "2022 - 2023",
+        description: "Collaborated on the transition from a monolithic Angular app to React micro-frontends.",
+    },
+];
